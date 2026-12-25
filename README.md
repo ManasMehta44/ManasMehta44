@@ -4,18 +4,20 @@ Third-year Electronics and Communication Engineering student at **NIT Hamirpur**
 
 ## Projects
 
-**[Smart Machine Health Monitor](https://github.com/ManasMehta44/smart-machine-health-monitor)**
+### 1) [Smart Machine Health Monitor](https://github.com/ManasMehta44/smart-machine-health-monitor)
 An ESP32-based condition monitoring system, simulated in Wokwi.
 - Reads temperature from a DHT22 and vibration from an MPU6050
 - Raises an alert when either reading crosses its limit
 - Publishes readings as JSON over Wi-Fi using MQTT
 - A Python subscriber logs the live data and alert status to CSV
 
-**[AI Notes Summarizer](https://github.com/ManasMehta44/ai-notes-summarizer)**
+### 2) [AI Notes Summarizer](https://github.com/ManasMehta44/ai-notes-summarizer)
 A Python tool that reads notes from a text file and summarizes them using the Google Gemini API.
 
-**Astable Multivibrator LED Blinker**
+### 3) Astable Multivibrator LED Blinker
 An op-amp (IC 741/LM358) oscillator that blinks an LED with no microcontroller. A capacitor repeatedly charges and discharges, switching the output high and low, and the RC values set the blink rate.
+
+▶️ [Watch my explanation on YouTube](https://youtu.be/xpfD6J6rq9A)
 
 ## Skills
 
