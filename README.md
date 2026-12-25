@@ -1,20 +1,41 @@
-<h1 align="center">Hi 👋, I'm Manas Mehta</h1>
-<h3 align="center">a tech enthusiast college student from india</h3>
+# Hi, I’m Manas Mehta 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=manasmehta44&label=Profile%20views&color=0e75b6&style=flat" alt="manasmehta44" /> </p>
+Third-year Electronics and Communication Engineering student at **NIT Hamirpur**. I like building things where hardware meets code, and I’m working towards a career in data analytics.
 
-- 📫 How to reach me **mehtamanas806@gmail.com**
+## Projects
 
-- ⚡ Fun fact **i like to travel**
+**[Smart Machine Health Monitor](https://github.com/ManasMehta44/smart-machine-health-monitor)**
+An ESP32-based condition monitoring system, simulated in Wokwi.
+- Reads temperature from a DHT22 and vibration from an MPU6050
+- Raises an alert when either reading crosses its limit
+- Publishes readings as JSON over Wi-Fi using MQTT
+- A Python subscriber logs the live data and alert status to CSV
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/manasmehta15" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="manasmehta15" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/vivid visions" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="vivid visions" height="30" width="40" /></a>
-</p>
+**[AI Notes Summarizer](https://github.com/ManasMehta44/ai-notes-summarizer)**
+A Python tool that reads notes from a text file and summarizes them using the Google Gemini API.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+**Astable Multivibrator LED Blinker**
+An op-amp (IC 741/LM358) oscillator that blinks an LED with no microcontroller. A capacitor repeatedly charges and discharges, switching the output high and low, and the RC values set the blink rate.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=manasmehta44&show_icons=true&locale=en" alt="manasmehta44" /></p>
+## Skills
 
+- **Languages:** Python, C++, Embedded C
+- **Hardware and IoT:** ESP32, Arduino, MQTT
+- **Tools:** Wokwi, Tinkercad, VS Code
+
+## Sports and achievements
+
+- ⚽ College football team player and hostel football vice captain
+- 🥋 Bronze medal in karate at Indira Gandhi Sports Complex
+- 🏓 Runner-up in intra-hostel table tennis
+- 🏸 Achievement in badminton
+
+## Beyond code
+
+- Participated in Rekkathon, organized by Vibhav, the ECE departmental club
+- Built the official ECE Department brochure for NIT Hamirpur in Canva
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/manas-mehta-54889a34a)
+- [Instagram](https://www.instagram.com/manasmehta15)
